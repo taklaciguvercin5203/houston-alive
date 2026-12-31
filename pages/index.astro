@@ -1,0 +1,56 @@
+---
+import HoustonGate from '../components/HoustonGate.astro';
+---
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Houston</title>
+	</head>
+	<body>
+		<h1>Houston</h1>
+		<HoustonGate />
+	</body>
+</html>
+
+<style is:global>
+	:root {
+		color-scheme: dark;
+		--sl-color-bg: #111218;
+		--sl-color-black: #0b0c10;
+		--sl-color-white: #f4f5f7;
+		--sl-color-text: #e6e8ee;
+		--sl-color-gray-1: #f4f5f7;
+		--sl-color-gray-2: #c7cad3;
+		--sl-color-gray-3: #969ba8;
+		--sl-color-gray-5: #343744;
+		--sl-color-gray-6: #282b36;
+		--sl-color-gray-7: #1a1d26;
+		--sl-color-hairline-light: #343744;
+		--sl-color-accent: #4af2c8;
+		--sl-color-accent-high: #8ff8dc;
+		--sl-color-text-accent: #7ce8d0;
+	}
+
+	html,
+	body {
+		min-height: 100%;
+	}
+
+	body {
+		margin: 0;
+		background:
+			radial-gradient(circle at top right, rgba(188, 82, 238, 0.12), transparent 28rem),
+			#111218;
+		color: #f4f5f7;
+		font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+	}
+
+	h1 {
+		margin: 0;
+		padding: 2rem;
+	}
+</style>

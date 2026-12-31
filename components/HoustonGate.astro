@@ -30,7 +30,7 @@ try {
   id="ha-gate-radio"
   title="Houston'ı geri getir"
   aria-label="Houston'ı geri getir"
-  {hideHouston ? undefined : 'hidden'} style="display: none;">
+  hidden={!hideHouston}>
 
   <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
     <path d="M10 3.5L5.5 8 10 12.5" />
@@ -94,7 +94,15 @@ try {
     }
 
     function isHidden() {
-      try { return localStorage.getItem(KEY) === 'true'; } catch (e) { return false; }
+      try {
+        if (localStorage.getItem(KEY) === 'true') return true;
+        if (localStorage.getItem(KEY) === 'false') return false;
+      } catch (e) {}
+
+      return document.cookie
+        .split(';')
+        .map(function (part) { return part.trim(); })
+        .some(function (part) { return part === KEY + '=true'; });
     }
 
     function showRadio(show) {
@@ -119,7 +127,6 @@ try {
       if (isHidden()) {
         if (html) html.setAttribute('data-ha-hidden', 'true');
         showRadio(true);
-        radio.style.display='block';
         return;
       }
       if (html) html.removeAttribute('data-ha-hidden');

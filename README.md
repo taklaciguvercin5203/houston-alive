@@ -1,13 +1,43 @@
-### 🚀 Astro Technology Company & Houston Hakkında
+# Astro Starter Kit: Minimal
 
-**Astro**, içerik odaklı web sitelerini sıfır JavaScript felsefesiyle yıldırım hızında çalıştırmak için geliştirilmiş açık kaynaklı modern bir web framework'üdür. 
+```sh
+npm create astro@latest -- --template minimal
+```
 
-Projenin arkasındaki **Astro Technology Company** ve topluluk geliştiricileri; dokümantasyonlarda, duyurularda ve hata sayfalarında rehberlik etmesi için sevimli, uzay temalı maskotları **Houston**'ı ekosisteme kazandırmıştır.
+> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
 
-### 🤖 Bu Projede Houston
-Bu projede Houston statik bir illüstrasyon olmaktan çıkıp;
-* Sayfa içeriğini analiz eden **Pagefind** arama motoruna entegre edilmiştir.
-* **Durak Kelime Filtrelemesi ve Sorgu İyileştirmesi:** Kullanıcı "MOSFET nedir?" veya "Direnç nasıl çalışır?" diye sorduğunda,`HA_STOPWORDS` filtresi devreye girer 5N1K soru eklerini ve dolgu kelimelerini temizler. Böylece Pagefind arama motoruna yalnızca aranan çekirdek terim "MOSFET" ve "Direnç" iletilir. Yapay zekaya soru yönlendirilirken her zaman kullanıcının orijinal sorusu korunur ve arama motoru çıktısı bağlam olarak eklenir.
-* **Fuzzy Small-Talk Motoru:** Gündelik sohbetler için dışarıdan hiçbir NLP kütüphanesi yüklemeden kendi vanilla js ile eşleştirme motorunu kullanır:
-* Kullanıcının imlecini ve etkileşimlerini takip eden canlı yüz ifadeleri, easter egg'ler, pozlamalar ve duygusal durumlar eklenmiştir.Yapboz gibi türetilerek daha da fazla arttırılabilir.
-* **Perplexity AI** altyapısıyla 0 maaliyetle sorulan soruları yanıtlayan canlı bir asistana dönüştürülmüştür istenirse yapay zeka API'si bağlanıp sohbet botuna çevirilebilir.
+## 🚀 Project Structure
+
+Inside of your Astro project, you'll see the following folders and files:
+
+```text
+/
+├── public/
+├── src/
+│   └── pages/
+│       └── index.astro
+└── package.json
+```
+
+Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+
+There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+
+Any static assets, like images, can be placed in the `public/` directory.
+
+## 🧞 Commands
+
+All commands are run from the root of the project, from a terminal:
+
+| Command                   | Action                                           |
+| :------------------------ | :----------------------------------------------- |
+| `npm install`             | Installs dependencies                            |
+| `npm run dev`             | Starts local dev server at `localhost:4321`      |
+| `npm run build`           | Build your production site to `./dist/`          |
+| `npm run preview`         | Preview your build locally, before deploying     |
+| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
+| `npm run astro -- --help` | Get help using the Astro CLI                     |
+
+## 👀 Want to learn more?
+
+Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
